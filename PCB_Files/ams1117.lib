@@ -1,0 +1,3 @@
+.subckt AMS1117 GND OUT IN
+B1 OUT GND V=min(3.3, max(V(IN,GND)-1.1, 0))
+.ends
