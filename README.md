@@ -9,4 +9,10 @@ I used the ams1117.lib as a simplified model to simulate schematic in Kicad and 
 
 Not yet manufactured or tested in real life
 
- Photos in Images folder show schematics and board layout in 3d
+## Board
+![3D view](Images/PCB%203D%20Viewer%201.png)
+
+![3D view, second angle](Images/PCB%203D%20Viewer%202.png)
+
+## Schematic
+![Schematic](Images/Board%20Schematic.png)
